@@ -1,6 +1,6 @@
 Here are a collection of scripts that I have created over lifetime of Move Mouse in response to feedback. Please feel free to [send me](mailto:contact@movemouse.co.uk) any requests for more.
 
-I recommend you use <a href="https://code.visualstudio.com/" target="_blank">Visual Studio Code</a> to create and edit scripts.
+I recommend you use [Visual Studio Code](https://code.visualstudio.com/) to create and edit scripts.
 
 ### Minimise All Windows (Show Desktop)
 ```PowerShell
