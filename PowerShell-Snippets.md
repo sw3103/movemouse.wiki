@@ -2,58 +2,58 @@ Here are a collection of scripts that I have created over lifetime of Move Mouse
 
 I recommend you use [Visual Studio Code](https://code.visualstudio.com/) to create and edit scripts.
 
-### Minimise All Windows (Show Desktop)
+## Minimise All Windows (Show Desktop)
 ```PowerShell
 $ShellApp = New-Object -ComObject Shell.Application
 $ShellApp.MinimizeAll()
 ```
-### Send Keystroke Combination
+## Send Keystroke Combination
 ```PowerShell
 # A full list of supported keystrokes can be found here:
 # http://msdn.microsoft.com/en-us/library/8c6yea83(v=vs.84).aspx
 $WshShell = New-Object -ComObject WScript.Shell
 $WshShell.SendKeys("^{ESC}")
 ```
-### Lock Session
+## Lock Session
 ```PowerShell
 Start-Process -FilePath "C:\Windows\System32\rundll32.exe" -ArgumentList "user32.dll,LockWorkStation"
 ```
-### Terminate Process
+## Terminate Process
 ```PowerShell
 Stop-Process -Name notepad -Force
 ```
-### Start Service
+## Start Service
 ```PowerShell
 Start-Service -Name MyService
 ```
-### Stop Service
+## Stop Service
 ```PowerShell
 Stop-Service -Name MyService
 ```
-### Restart Service
+## Restart Service
 ```PowerShell
 Restart-Service -Name MyService -Force
 ```
-### Delete File
+## Delete File
 ```PowerShell
 Remove-Item -Path "C:\My Path\MyFile.ext" -Force
 ```
-### Copy File
+## Copy File
 ```PowerShell
 Copy-Item -Path "C:\My Path\MyFile.ext" -Destination "C:\Another Path\MyFile.ext" -Force
 ```
-### Move File
+## Move File
 ```PowerShell
 Move-Item -Path "C:\My Path\MyFile.ext" -Destination "C:\Another Path\MyFile.ext" -Force
 ```
-### Send Keystroke Combination
+## Send Keystroke Combination
 ```PowerShell
 # A full list of supported keystrokes can be found here:
 # http://msdn.microsoft.com/en-us/library/8c6yea83(v=vs.84).aspx
 $WshShell = New-Object -ComObject WScript.Shell
 $WshShell.SendKeys("^{ESC}")
 ```
-### Minimise, Maximise and Restore Window
+## Minimise, Maximise and Restore Window
 ```PowerShell
 Add-Type -MemberDefinition @"
 //[https://docs.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-showwindow](https://www.google.com/url?q=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fwindows%2Fwin32%2Fapi%2Fwinuser%2Fnf-winuser-showwindow&sa=D&sntz=1&usg=AOvVaw1GoRFzdLibOvsmuPa7BbYk)
@@ -69,7 +69,7 @@ $Hwnd = (Get-Process -Name "Notepad")[0].MainWindowHandle # Obtain handle to win
 [Win32.NativeMethods]::ShowWindowAsync($Hwnd, 3) # Maximise window
 [Win32.NativeMethods]::ShowWindowAsync($Hwnd, 4) # Restore window
 ```
-### Position Window
+## Position Window
 ```PowerShell
 Add-Type -TypeDefinition @"
 using System;
@@ -110,7 +110,7 @@ $Width = $Rect.Right - $Rect.Left # Calculate width
 $Height = $Rect.Bottom - $Rect.Top # Calculate height
 [NativeMethods]::MoveWindow($Hwnd, 500, 500, $Width, $Height, $true) # Move window
 ```
-### Click And Drag Mouse Cursor
+## Click And Drag Mouse Cursor
 ```PowerShell
 Add-Type -TypeDefinition @"
 using System;
@@ -161,7 +161,7 @@ namespace NativeMethods
 [NativeMethods.Mouse]::SetCursorPos(2007, 400) # Move cursor to target location
 [NativeMethods.Mouse]::MouseUp() # Release left mouse button
 ```
-### Silently Move Mouse Cursor
+## Silently Move Mouse Cursor
 ```PowerShell
 Add-Type -TypeDefinition @"
 using System;
