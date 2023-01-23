@@ -52,4 +52,4 @@ https://www.nvidia.com/en-us/geforce/forums/geforce-experience/14/280205/geforce
 
 This could cause anything that is reliant on the system idle time, such as screen savers, Move Mouse, etc. to falsely detect user activity when there is none.
 
-Even though this thread is quite old now, I still get users contact me that have this issue.
+Even though this thread is quite old now, I still get users contacting me with this issue.
