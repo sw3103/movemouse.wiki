@@ -19,7 +19,7 @@ You will quickly notice that Move Mouse will present you with some options when 
 ### Gear
 Opens the Settings section where you can access the many different options to help you customise Move Mouse for your requirements.
 ### PayPal
-Directs you to PayPal where you can [Donate](#donate).
+Directs you to PayPal where you can [PayPal Donate](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=QZTWHD9CRW5XN).
 ### Question Mark
 Brings you to this help site.
 ### Twitter
