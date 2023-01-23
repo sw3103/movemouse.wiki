@@ -229,6 +229,9 @@ Do not show the Move Mouse system tray icon.
 > :warning: If you opt to hide both the Move Mouse window and system tray icon, there will be no way to access the Settings for further customisations. The Move Mouse system tray icon will be visible momentarily at launch, which will allow you to right-click and access Settings.
 #### Show system tray notifications
 Displays toast style popups from the system tray to inform of status changes. Useful for troubleshooting.
+
+<img src="https://github.com/sw3103/movemouse/blob/master/Images/systemtray_notification.png">
+
 #### Show current status on main window
 Show Move Mouse's status on the main screen to compliment the outer ring colour.
 #### Disable button animations
