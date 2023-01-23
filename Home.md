@@ -54,7 +54,7 @@ Move Mouse is asleep because there is an active Blackout window in operation.
 
 <img src="https://github.com/sw3103/movemouse/blob/master/Images/mm_purple.png" width="200">
 
-### Pausing On battery (Orange)
+### Paused On Battery (Orange)
 Move Mouse has automatically paused because it has detected it is running on battery power (this option needs to be enabled in Behaviour).
 
 <img src="https://github.com/sw3103/movemouse/blob/master/Images/mm_orange.png" width="200">
