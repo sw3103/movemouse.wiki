@@ -33,6 +33,15 @@ Invoke-WebRequest -Uri:"https://raw.githubusercontent.com/sw3103/movemouse/maste
 & $ScriptPath
 ```
 
+You should now be able to see your last input and idle time, which will automatically update when user input is detected.
+
+<img src="https://github.com/sw3103/movemouse/blob/master/Images/watch_idle_time.png">
+
+> ℹ️ This screenshot was taken from a Windows 11 workstation, and may look slightly different on other versions of Windows.
+
+If you leave the Windows PowerShell console open in the background whilst Move Mouse is running, you should hopefully see the idle time reset when your Actions are executed.
+## Contact
+When all else fails, please feel free to [contact me](mailto:contact@movemouse.co.uk) with any issues or questions you might have.
 ## Known Issues
 ### NVIDIA Software
 Some users have experienced a bug in the NVIDIA Experience software which is causing the idle time to constantly reset to 0.
