@@ -41,7 +41,7 @@ You should now be able to see your last input and idle time, which will automati
 
 If you leave the Windows PowerShell console open in the background whilst Move Mouse is running, you should hopefully see the idle time reset when your Actions are executed.
 ## Reset
-If you would like to reset Move Mouse to default settings, you can do this be deleting or renaming the [Settings.xml])https://github.com/sw3103/movemouse/wiki/File-Locations#settingsxml) file. Make sure you exit Move Mouse before doing so.
+If you would like to reset Move Mouse to default settings, you can do this be deleting or renaming the [Settings.xml](https://github.com/sw3103/movemouse/wiki/File-Locations#settingsxml) file. Make sure you exit Move Mouse before doing so.
 ## Contact
 When all else fails, please feel free to [contact me](mailto:contact@movemouse.co.uk) with any issues or questions you might have. Please be sure to attach your [Settings.xml](https://github.com/sw3103/movemouse/wiki/File-Locations#settingsxml) and [Move Mouse.log](https://github.com/sw3103/movemouse/wiki/File-Locations#move-mouselog) files which will greatly improve my chances of helping you.
 ## Known Issues
