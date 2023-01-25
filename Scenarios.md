@@ -1,4 +1,4 @@
-## Keep Remote Session Alive When Working From Home
+## Keep Remote Session Alive Whilst Working From Home
 By far the most common use of Move Mouse is to keep remote sessions alive whilst working from home.
 
 Most companies employ strict session idle times that will disconnect you when you're away from your computer, resulting in you having to reconnect all over again.
