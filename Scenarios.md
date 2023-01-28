@@ -47,4 +47,23 @@ Here is how your two Blackout windows combine to only allow Move Mouse to be act
 <img src="https://github.com/sw3103/movemouse/blob/master/Images/example_workinghours_grid.png">
 
 ## Reactivate Previous Active Window On Pause/Stop
-In response to this (Feature request)[https://github.com/sw3103/movemouse/issues/32], here is how you can configure Move Mouse to automatically reactivate the last active window when it pauses/stops.
+In response to this [Feature Request](https://github.com/sw3103/movemouse/issues/32), here is how you can configure Move Mouse to automatically reactivate the last active window when it pauses/stops.
+
+1. Download the [Capture Active Window.ps1](https://github.com/sw3103/movemouse/blob/master/Utils/Capture%20Active%20Window.ps1), which will detect the active windows and save it's PID to a text file.
+2. Add a new [PowerShell Script](https://github.com/sw3103/movemouse/wiki#powershell-script) **Start** Action and configure it as below using the path you downloaded [Capture Active Window.ps1](https://github.com/sw3103/movemouse/blob/master/Utils/Capture%20Active%20Window.ps1) to. This Action should be at the very top of your list.
+
+<img src="https://github.com/sw3103/movemouse/blob/master/Images/example_activatepreviouswindow_capture.png" width="688">
+
+3. Now specify whichever Actions you want Move Mouse to perform at each Interval to keep your session alive.
+4. Download the [Activate Window.ps1](https://github.com/sw3103/movemouse/blob/master/Utils/Activate%20Window.ps1), which will read the previously captured PID from the text file, and attempt to reactivate the window.
+5. Add a new [PowerShell Script](https://github.com/sw3103/movemouse/wiki#powershell-script) **Stop** Action and configure it as below using the path you downloaded [Activate Window.ps1](https://github.com/sw3103/movemouse/blob/master/Utils/Activate%20Window.ps1) to. This Action should be at the very bottom of your list.
+
+<img src="https://github.com/sw3103/movemouse/blob/master/Images/example_activatepreviouswindow_restore.png" width="688">
+
+6. In the Behaviour section, configure Move Mouse to automatically pause and resume when user activity is detected.
+
+<img src="https://github.com/sw3103/movemouse/blob/master/Images/example_activatepreviouswindow_behaviour.png" width="688">
+
+7. In the Appearance section, ensure Move Mouse is not configured to become the topmost application when it's active, otherwise the active window you will be capturing will be Move Mouse itself.
+
+<img src="https://github.com/sw3103/movemouse/blob/master/Images/example_activatepreviouswindow_behaviour.png" width="688">
