@@ -45,3 +45,6 @@ I am going to use a typical Monday - Friday 8:00 am - 6:00 pm working week as an
 Here is how your two Blackout windows combine to only allow Move Mouse to be active during your working hours.
 
 <img src="https://github.com/sw3103/movemouse/blob/master/Images/example_workinghours_grid.png">
+
+## Reactivate Previous Active Window On Pause/Stop
+In response to this (Feature request)[https://github.com/sw3103/movemouse/issues/32], here is how you can configure Move Mouse to automatically reactivate the last active window when it pauses/stops.
