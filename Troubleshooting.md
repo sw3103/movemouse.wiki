@@ -1,5 +1,5 @@
 ## Windows 11
-A lot of users ask if a recent upgrade to Windows 11 could be the cause of their issue, although so far this has never been the case. The .NET Framework 4.7.2 and low-level Windows API's requirements are available across all supported versions of Windows, and therefore it is unlikely that Windows 11 is the problem.
+A lot of users ask if a recent upgrade to Windows 11 could be the cause of their issue, although so far this has never been the case. The .NET Framework 4.7.2 and low-level Windows API's required for Move Mouse are available across all supported versions of Windows, and therefore it is unlikely that Windows 11 is the problem.
 ## Logging
 The very first thing I would suggest if Move Mouse isn't behaving would be to [enable logging](https://github.com/sw3103/movemouse/wiki#enable-logging).
 ## Notifications
