@@ -45,6 +45,16 @@ If you leave the Windows PowerShell console open in the background whilst Move M
 ## Reset
 If you would like to reset Move Mouse to default settings, you can do this be deleting or renaming the [Settings.xml](https://github.com/sw3103/movemouse/wiki/File-Locations#settingsxml) file. Make sure you exit Move Mouse before doing so.
 ## Known Issues
+### Administrator/Alternate User Context
+If an application which has been opened in the Administrator or another user's context is in the foreground, then the Actions that are being executed may not reset the system idle time, and eventually allow the session to become idle. This is because Windows is essentially preventing an application (Move Mouse) running in the logged-on user's context from interacting with applications in a different session.
+
+Version 4.16.3 will detect this and show the following warning in the logs.
+```
+[WRN]	PerformActions	Your system idle time has not been reset which may result in session timeout due to lack of user activity. Please refer to the Troubleshooting section in the Wiki for further assistance (https://github.com/sw3103/movemouse/wiki/Troubleshooting).
+```
+
+There are two possible workarounds in this scenario:
+
 ### NVIDIA Software
 Some users have experienced a bug in the NVIDIA Experience software which is causing the idle time to constantly reset to 0.
 
