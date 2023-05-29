@@ -55,6 +55,8 @@ Version 4.16.3 will detect this and show the following warning in the logs.
 
 There are two possible workarounds in this scenario:
 
+1. Launch Move Mouse in the same Administrator/alternate user's context as the application that will be in the foreground.
+2. Use the [Activate Application](https://github.com/sw3103/movemouse/wiki#activate-application) Action to bring an application into the foreground that is running in the logged-on user's context.
 ### NVIDIA Software
 Some users have experienced a bug in the NVIDIA Experience software which is causing the idle time to constantly reset to 0.
 
