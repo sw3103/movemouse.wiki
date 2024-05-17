@@ -66,4 +66,4 @@ In response to this [Feature Request](https://github.com/sw3103/movemouse/issues
 
 7. In the Appearance section, ensure Move Mouse is not configured to become the topmost application when it's active, otherwise the active window you will be capturing will be Move Mouse itself.
 
-<img src="https://github.com/sw3103/movemouse/blob/master/Images/example_activatepreviouswindow_behaviour.png" width="688">
+<img src="https://github.com/sw3103/movemouse/blob/master/Images/example_activatepreviouswindow_appearance.png" width="688">
