@@ -10,4 +10,4 @@ Only available if you have [enabled logging](https://github.com/sw3103/movemouse
 ### Microsoft Store
 %LocalAppData%\Packages\1258EllAbi.MoveMouse_hjfwaxvfbwh7t\LocalState
 ### GitHub
-%Temp%\Ellanet\Move Mouse\Settings.xml
+%Temp%\Ellanet\Move Mouse
